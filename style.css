@@ -32,3 +32,5 @@ body{font-family:'Tajawal',sans-serif;line-height:1.85}html[lang=en] body{font-f
 .achievement-results{display:block;margin-top:22px}
 .achievement-results img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;background:#000;border-radius:8px}
 .achievement-results span{display:block;margin-top:8px;font-size:13px;color:var(--accent)}
+
+.featured-analysis{grid-column:1/-1;display:grid;grid-template-columns:1.3fr 1fr;align-items:center}.featured-analysis .project-image{aspect-ratio:auto;height:auto;border:0;padding:22px}.featured-analysis .project-image img{height:auto}.featured-analysis .tags{flex-wrap:wrap;line-height:1.8}.case-metrics{display:flex;gap:28px;margin-bottom:24px}.case-metrics span{display:flex;flex-direction:column}.case-metrics strong{font:500 24px 'Outfit',sans-serif;direction:ltr}.case-metrics small{color:var(--muted);font-size:12px}@media(max-width:720px){.featured-analysis{grid-template-columns:1fr}.featured-analysis .project-image{padding:14px}.case-metrics{gap:20px}.case-metrics strong{font-size:21px}}
